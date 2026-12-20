@@ -113,6 +113,17 @@ Foi criado o arquivo `scripts/ftp_test.sh` para automatizar a execução do test
 
 O script utiliza as wordlists armazenadas no diretório `wordlists/`.
 
+### Como executar o script
+
+Com o Kali Linux e o Medusa instalados, abra o terminal na pasta principal do projeto e execute:
+
+```bash
+chmod +x scripts/ftp_test.sh
+./scripts/ftp_test.sh
+```
+
+O script utiliza as wordlists armazenadas na pasta `wordlists/` e realiza o teste contra o servidor Metasploitable 2 do laboratório.
+
 ## 9. Medidas preventivas
 
 Algumas medidas que ajudam a reduzir os riscos de ataques de força bruta:
