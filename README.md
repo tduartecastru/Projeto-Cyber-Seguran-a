@@ -41,13 +41,13 @@ Evidência: conectividade entre as máquinas
 ![Teste de conectividade](images/teste%20de%20comunica%C3%A7%C3%A3o.png)
 Inicialmente, foi realizado um teste de conectividade utilizando o comando:
 
-```bash
+```
 ping -c 4 192.168.56.101
 ```
 
 Em seguida, foi realizado o reconhecimento dos serviços disponíveis com o Nmap:
 
-```bash
+```
 nmap -sV 192.168.56.101
 ```
 
@@ -57,7 +57,7 @@ Durante a análise, foi identificada a porta 21 TCP aberta, executando o serviç
 
 Foi realizado um teste manual de autenticação no servidor FTP:
 
-```bash
+``
 ftp 192.168.56.101
 ```
 
@@ -91,8 +91,12 @@ As listas continham quatro usuários e quatro senhas, totalizando 16 combinaçõ
 
 Foi utilizado o seguinte comando:
 
-```bash
-medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp
+``
+medusa -h 192.168.56.101 \
+-U wordlists/users.txt \
+-P wordlists/pass.txt \
+-M ftp
+
 ```
 
 ### Resultado obtido
@@ -117,8 +121,9 @@ O script utiliza as wordlists armazenadas no diretório `wordlists/`.
 
 Com o Kali Linux e o Medusa instalados, abra o terminal na pasta principal do projeto e execute:
 
-```bash
+```
 chmod +x scripts/ftp_test.sh
+
 ./scripts/ftp_test.sh
 ```
 
