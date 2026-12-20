@@ -37,7 +37,8 @@ Foi utilizada uma rede Host-Only no VirtualBox, permitindo a comunicação entre
 - Metasploitable 2: `192.168.56.101`
 
 ## 4. Reconhecimento do ambiente
-
+Evidência: conectividade entre as máquinas
+![Teste de conectividade](images/teste%20de%20comunica%C3%A7%C3%A3o.png)
 Inicialmente, foi realizado um teste de conectividade utilizando o comando:
 
 ```bash
