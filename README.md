@@ -154,6 +154,11 @@ O projeto também proporcionou experiência prática com Kali Linux, máquinas v
 
 Todos os testes foram realizados em ambiente virtual controlado, utilizando máquinas destinadas à prática de segurança cibernética.
 
+## Documentação complementar
+
+- [DVWA — Testes de autenticação](dvwa.md)
+- [SMB — Enumeração e Password Spraying](smb.md)
+
 Este projeto possui finalidade exclusivamente educacional. Não utilize essas técnicas contra sistemas ou redes sem autorização.
 
 ---
