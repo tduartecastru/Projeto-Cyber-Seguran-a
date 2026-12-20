@@ -65,3 +65,25 @@ O exercício permitiu compreender a estrutura de um formulário de autenticaçã
 - Adotar autenticação multifator.
 - Monitorar tentativas de login.
 - Implementar mecanismos contra automação abusiva.
+## 10. Investigação técnica complementar
+
+Foi realizada uma análise adicional do comportamento HTTP do DVWA.
+
+### Verificações realizadas
+
+- Página `/dvwa/`: resposta HTTP `302 Found`, com redirecionamento para `login.php`.
+- Página `/dvwa/login.php`: resposta HTTP `200 OK`.
+- Servidor identificado: Apache 2.2.8 (Ubuntu).
+- Versão PHP identificada: 5.2.4.
+- Cookie de sessão identificado: `PHPSESSID`.
+- Cookie de configuração identificado: `security`.
+
+Também foi confirmada a diferença entre a sessão autenticada do navegador e as requisições independentes realizadas com `curl`.
+
+### Situação da automação
+
+O Hydra 9.7 foi instalado e sua documentação do módulo `http-get-form` foi consultada.
+
+A estrutura do formulário foi identificada, incluindo o método GET e os campos `username` e `password`.
+
+Entretanto, a automação de tentativas de autenticação ainda não foi executada nem validada. Portanto, não há resultado automatizado a apresentar nesta etapa.
