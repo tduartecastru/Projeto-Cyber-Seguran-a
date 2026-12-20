@@ -159,6 +159,20 @@ Todos os testes foram realizados em ambiente virtual controlado, utilizando máq
 - [DVWA — Testes de autenticação](dvwa.md)
 - [SMB — Enumeração e Password Spraying](smb.md)
 
+## Status das atividades
+
+| Atividade | Status |
+|---|---|
+| Configuração do laboratório virtual | Concluída |
+| Reconhecimento de serviços com Nmap | Concluído |
+| Teste de força bruta FTP com Medusa | Concluído |
+| Análise de autenticação no DVWA | Testes manuais concluídos |
+| Automação HTTP com Hydra | Pendente de validação |
+| Enumeração SMB | Concluída |
+| Password spraying SMB com Medusa | Concluído |
+
+**Observação:** Os testes foram realizados em ambiente virtual controlado, utilizando Kali Linux e Metasploitable 2. A automação HTTP no DVWA foi investigada, mas não chegou a ser executada e validada.
+
 Este projeto possui finalidade exclusivamente educacional. Não utilize essas técnicas contra sistemas ou redes sem autorização.
 
 ---
